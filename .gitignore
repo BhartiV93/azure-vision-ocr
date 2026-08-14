@@ -1,0 +1,16 @@
+# Azure credentials
+.env
+
+# Python virtual environment
+.venv/
+
+# Python-generated files
+__pycache__/
+*.pyc
+
+# VS Code workspace settings
+.vscode/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
